@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>เกี่ยวกับฉัน | ชวัลลักษณ์ กระสังข์ Portfolio</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script>tailwind.config={theme:{extend:{colors:{cream:'#FAF6F0',sand:'#EFE6D8',brown:'#8B6B4A',dark:'#3E3125'}}}}</script>
+<link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>body{font-family:'Sarabun',sans-serif}</style>
+</head>
+<body class="bg-cream text-dark min-h-screen flex flex-col">
+<!-- ===== Navbar (เหมือนกันทุกหน้า) ===== -->
+<header class="sticky top-0 z-40 bg-white/90 backdrop-blur border-b border-sand">
+  <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+    <a href="index.html" class="font-bold text-lg text-brown">Chawanlak.</a>
+    <nav class="hidden md:flex gap-6 text-sm"><a href="index.html" class="py-1 border-b-2 border-transparent text-stone-600 hover:text-brown">หน้าแรก</a><a href="about.html" class="py-1 border-b-2 border-brown text-brown font-semibold">เกี่ยวกับฉัน</a><a href="projects.html" class="py-1 border-b-2 border-transparent text-stone-600 hover:text-brown">ผลงาน</a><a href="activities.html" class="py-1 border-b-2 border-transparent text-stone-600 hover:text-brown">กิจกรรม/เกียรติบัตร</a><a href="contact.html" class="py-1 border-b-2 border-transparent text-stone-600 hover:text-brown">ติดต่อ</a></nav>
+    <button id="menuBtn" class="md:hidden text-2xl" aria-label="เมนู">☰</button>
+  </div>
+  <nav id="mobileNav" class="hidden md:hidden flex-col gap-3 px-4 pb-4 text-sm bg-white"><a href="index.html" class="py-1 border-b-2 border-transparent text-stone-600 hover:text-brown">หน้าแรก</a><a href="about.html" class="py-1 border-b-2 border-brown text-brown font-semibold">เกี่ยวกับฉัน</a><a href="projects.html" class="py-1 border-b-2 border-transparent text-stone-600 hover:text-brown">ผลงาน</a><a href="activities.html" class="py-1 border-b-2 border-transparent text-stone-600 hover:text-brown">กิจกรรม/เกียรติบัตร</a><a href="contact.html" class="py-1 border-b-2 border-transparent text-stone-600 hover:text-brown">ติดต่อ</a></nav>
+</header>
+<main class="flex-1">
+<section class="max-w-6xl mx-auto px-4 py-14 grid md:grid-cols-5 gap-10">
+  <div class="md:col-span-2">
+  <!-- เปลี่ยนเป็นรูปบรรยากาศการเรียน/รูปถ่ายของคุณ: images/about.jpg -->
+<img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=80" alt="รูปบรรยากาศการเรียน" loading="lazy" class="aspect-square w-full object-cover rounded-3xl shadow-lg" onerror="this.style.opacity=.15" >
+  </div>
+  <div class="md:col-span-3">
+    <h1 class="text-3xl font-bold">เกี่ยวกับฉัน</h1>
+    <p class="mt-4 text-stone-600 leading-relaxed">ฉันชื่อ ชวัลลักษณ์ กระสังข์ ชอบเรียนรู้สิ่งใหม่ ชอบแก้ปัญหาด้วยเทคโนโลยี และสนใจการทำกิจกรรมเพื่อสังคม (แก้ไขข้อความแนะนำตัวตรงนี้)</p>
+    <h2 class="text-xl font-semibold mt-8">ข้อมูลการศึกษา</h2>
+    <ul class="mt-3 space-y-2 text-stone-700">
+      <li>🏫 โรงเรียนเตรียมอุดมศึกษาพัฒนาการรัชดา (ม.4 – ม.6)</li>
+      <li>📚 แผนการเรียน: วิทย์-คณิต (แก้ไขตามจริง)</li>
+      <li>⭐ GPAX: <b>3.85</b> (ตัวอย่าง — แก้ไขตามจริง)</li>
+    </ul>
+    <h2 class="text-xl font-semibold mt-8">Statement of Purpose</h2>
+    <p class="mt-3 text-stone-600 leading-relaxed bg-white rounded-xl p-5 border-l-4 border-brown">ฉันตั้งใจศึกษาต่อในสาขาวิทยาการคอมพิวเตอร์ เพราะเชื่อว่าเทคโนโลยีช่วยแก้ปัญหาในชีวิตจริงได้ จากประสบการณ์ทำโครงงานและกิจกรรมจิตอาสา ทำให้ฉันเห็นความสำคัญของการนำความรู้ไปใช้ประโยชน์ต่อผู้อื่น และอยากพัฒนาตนเองให้เป็นนักพัฒนาที่สร้างสรรค์สิ่งที่มีคุณค่าต่อสังคม (แก้ไขตามเป้าหมายของคุณ)</p>
+  </div>
+</section>
+<section class="max-w-6xl mx-auto px-4">
+  <h2 class="text-2xl font-bold mb-6">ทักษะความสามารถ</h2>
+  <div class="grid grid-cols-2 md:grid-cols-3 gap-4"><div class="bg-white rounded-xl p-5 shadow-sm"><div class="text-3xl">💻</div><h4 class="font-semibold mt-2">การเขียนโปรแกรม</h4><p class="text-sm text-stone-600">HTML, CSS, JavaScript, Python เบื้องต้น</p></div><div class="bg-white rounded-xl p-5 shadow-sm"><div class="text-3xl">🔬</div><h4 class="font-semibold mt-2">การวิจัยและทดลอง</h4><p class="text-sm text-stone-600">ออกแบบการทดลอง วิเคราะห์ข้อมูล</p></div><div class="bg-white rounded-xl p-5 shadow-sm"><div class="text-3xl">🎨</div><h4 class="font-semibold mt-2">การออกแบบ</h4><p class="text-sm text-stone-600">Canva, Figma, Photoshop</p></div><div class="bg-white rounded-xl p-5 shadow-sm"><div class="text-3xl">🗣️</div><h4 class="font-semibold mt-2">การสื่อสาร</h4><p class="text-sm text-stone-600">นำเสนอผลงานต่อหน้าชุมชน</p></div><div class="bg-white rounded-xl p-5 shadow-sm"><div class="text-3xl">🤝</div><h4 class="font-semibold mt-2">ภาวะผู้นำ</h4><p class="text-sm text-stone-600">บริหารทีมและจัดกิจกรรม</p></div><div class="bg-white rounded-xl p-5 shadow-sm"><div class="text-3xl">🌐</div><h4 class="font-semibold mt-2">ภาษาอังกฤษ</h4><p class="text-sm text-stone-600">สื่อสารและอ่านบทความวิชาการ</p></div></div>
+</section>
+</main>
+<!-- ===== Footer (เหมือนกันทุกหน้า) ===== -->
+<footer class="bg-dark text-sand mt-16">
+  <div class="max-w-6xl mx-auto px-4 py-8 text-sm flex flex-col md:flex-row justify-between gap-2">
+    <p>© 2026 นางสาว ชวัลลักษณ์ กระสังข์ · โรงเรียนเตรียมอุดมศึกษาพัฒนาการรัชดา</p>
+    <p>Portfolio สำหรับ TCAS รอบ Portfolio</p>
+  </div>
+</footer>
+<script>
+document.getElementById('menuBtn').onclick=()=>{const m=document.getElementById('mobileNav');m.classList.toggle('hidden');m.classList.toggle('flex')};
+
+</script>
+</body>
+</html>

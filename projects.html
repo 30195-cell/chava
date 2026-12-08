@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ผลงาน | ชวัลลักษณ์ กระสังข์ Portfolio</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script>tailwind.config={theme:{extend:{colors:{cream:'#FAF6F0',sand:'#EFE6D8',brown:'#8B6B4A',dark:'#3E3125'}}}}</script>
+<link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>body{font-family:'Sarabun',sans-serif}</style>
+</head>
+<body class="bg-cream text-dark min-h-screen flex flex-col">
+<!-- ===== Navbar (เหมือนกันทุกหน้า) ===== -->
+<header class="sticky top-0 z-40 bg-white/90 backdrop-blur border-b border-sand">
+  <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+    <a href="index.html" class="font-bold text-lg text-brown">Chawanlak.</a>
+    <nav class="hidden md:flex gap-6 text-sm"><a href="index.html" class="py-1 border-b-2 border-transparent text-stone-600 hover:text-brown">หน้าแรก</a><a href="about.html" class="py-1 border-b-2 border-transparent text-stone-600 hover:text-brown">เกี่ยวกับฉัน</a><a href="projects.html" class="py-1 border-b-2 border-brown text-brown font-semibold">ผลงาน</a><a href="activities.html" class="py-1 border-b-2 border-transparent text-stone-600 hover:text-brown">กิจกรรม/เกียรติบัตร</a><a href="contact.html" class="py-1 border-b-2 border-transparent text-stone-600 hover:text-brown">ติดต่อ</a></nav>
+    <button id="menuBtn" class="md:hidden text-2xl" aria-label="เมนู">☰</button>
+  </div>
+  <nav id="mobileNav" class="hidden md:hidden flex-col gap-3 px-4 pb-4 text-sm bg-white"><a href="index.html" class="py-1 border-b-2 border-transparent text-stone-600 hover:text-brown">หน้าแรก</a><a href="about.html" class="py-1 border-b-2 border-transparent text-stone-600 hover:text-brown">เกี่ยวกับฉัน</a><a href="projects.html" class="py-1 border-b-2 border-brown text-brown font-semibold">ผลงาน</a><a href="activities.html" class="py-1 border-b-2 border-transparent text-stone-600 hover:text-brown">กิจกรรม/เกียรติบัตร</a><a href="contact.html" class="py-1 border-b-2 border-transparent text-stone-600 hover:text-brown">ติดต่อ</a></nav>
+</header>
+<main class="flex-1">
+<section class="max-w-6xl mx-auto px-4 py-14">
+  <h1 class="text-3xl font-bold">ผลงานและโครงงาน</h1>
+  <div class="flex flex-wrap gap-2 mt-6">
+    <button class="filter px-4 py-2 rounded-full text-sm bg-brown text-white" data-f="all">ทั้งหมด</button>
+    <button class="filter px-4 py-2 rounded-full text-sm bg-sand" data-f="academic">วิชาการ</button>
+    <button class="filter px-4 py-2 rounded-full text-sm bg-sand" data-f="creative">กิจกรรม/สร้างสรรค์</button>
+  </div>
+  <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-8"><article data-cat="academic" class="card bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition flex flex-col">
+<!-- เปลี่ยนเป็นรูปหน้าปกผลงานชิ้นที่ 1: images/project1.jpg -->
+<img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=900&q=80" alt="รูปหน้าปกโครงงานวิทยาศาสตร์" loading="lazy" class="aspect-video w-full object-cover" onerror="this.style.opacity=.15" >
+<div class="p-5 flex-1 flex flex-col"><span class="text-xs text-brown">วิชาการ</span>
+<h3 class="font-semibold mt-1 flex-1">โครงงานวิทยาศาสตร์: น้ำยาล้างจานจากเปลือกส้ม</h3>
+<button class="open-modal mt-4 self-start px-4 py-2 text-sm rounded-full bg-brown text-white hover:bg-dark" data-title="โครงงานวิทยาศาสตร์: น้ำยาล้างจานจากเปลือกส้ม" data-desc="ศึกษาการสกัดสารจากเปลือกส้มเพื่อผลิตน้ำยาล้างจานธรรมชาติ ทดลองเปรียบเทียบประสิทธิภาพการขจัดคราบไขมัน 3 สูตร และสรุปผลด้วยสถิติเบื้องต้น ได้รับรางวัลระดับโรงเรียน" data-img="https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=1400&q=80">ดูรายละเอียด</button></div></article><article data-cat="academic" class="card bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition flex flex-col">
+<!-- เปลี่ยนเป็นรูปหน้าปกผลงานชิ้นที่ 2: images/project2.jpg -->
+<img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=900&q=80" alt="รูปหน้าปกโครงงานเขียนโปรแกรม" loading="lazy" class="aspect-video w-full object-cover" onerror="this.style.opacity=.15" >
+<div class="p-5 flex-1 flex flex-col"><span class="text-xs text-brown">วิชาการ</span>
+<h3 class="font-semibold mt-1 flex-1">แอปพลิเคชันจัดตารางอ่านหนังสือ</h3>
+<button class="open-modal mt-4 self-start px-4 py-2 text-sm rounded-full bg-brown text-white hover:bg-dark" data-title="แอปพลิเคชันจัดตารางอ่านหนังสือ" data-desc="พัฒนาเว็บแอปช่วยวางแผนการอ่านหนังสือสอบ ใช้ HTML, CSS และ JavaScript มีระบบแจ้งเตือนและสรุปความก้าวหน้ารายสัปดาห์" data-img="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=1400&q=80">ดูรายละเอียด</button></div></article><article data-cat="creative" class="card bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition flex flex-col">
+<!-- เปลี่ยนเป็นรูปหน้าปกผลงานชิ้นที่ 3: images/project3.jpg -->
+<img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=900&q=80" alt="รูปหน้าปกงานออกแบบโปสเตอร์" loading="lazy" class="aspect-video w-full object-cover" onerror="this.style.opacity=.15" >
+<div class="p-5 flex-1 flex flex-col"><span class="text-xs text-brown">กิจกรรม/สร้างสรรค์</span>
+<h3 class="font-semibold mt-1 flex-1">โปสเตอร์รณรงค์ลดขยะพลาสติก</h3>
+<button class="open-modal mt-4 self-start px-4 py-2 text-sm rounded-full bg-brown text-white hover:bg-dark" data-title="โปสเตอร์รณรงค์ลดขยะพลาสติก" data-desc="ออกแบบสื่อรณรงค์เพื่อสิ่งแวดล้อม ใช้โปรแกรมออกแบบกราฟิก จัดแสดงในงานนิทรรศการของโรงเรียน" data-img="https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=1400&q=80">ดูรายละเอียด</button></div></article><article data-cat="academic" class="card bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition flex flex-col">
+<!-- เปลี่ยนเป็นรูปหน้าปกผลงานชิ้นที่ 4: images/project4.jpg -->
+<img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=900&q=80" alt="รูปหน้าปกงานวิจัย" loading="lazy" class="aspect-video w-full object-cover" onerror="this.style.opacity=.15" >
+<div class="p-5 flex-1 flex flex-col"><span class="text-xs text-brown">วิชาการ</span>
+<h3 class="font-semibold mt-1 flex-1">รายงานวิจัย: พฤติกรรมการใช้โซเชียลมีเดียของวัยรุ่น</h3>
+<button class="open-modal mt-4 self-start px-4 py-2 text-sm rounded-full bg-brown text-white hover:bg-dark" data-title="รายงานวิจัย: พฤติกรรมการใช้โซเชียลมีเดียของวัยรุ่น" data-desc="สำรวจกลุ่มตัวอย่างนักเรียน 120 คน วิเคราะห์ข้อมูลด้วยสถิติเชิงพรรณนา และนำเสนอผลในงานประกวดโครงงาน" data-img="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=1400&q=80">ดูรายละเอียด</button></div></article><article data-cat="creative" class="card bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition flex flex-col">
+<!-- เปลี่ยนเป็นรูปหน้าปกผลงานชิ้นที่ 5: images/project5.jpg -->
+<img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=900&q=80" alt="รูปหน้าปกกิจกรรมการทำงานเป็นทีม" loading="lazy" class="aspect-video w-full object-cover" onerror="this.style.opacity=.15" >
+<div class="p-5 flex-1 flex flex-col"><span class="text-xs text-brown">กิจกรรม/สร้างสรรค์</span>
+<h3 class="font-semibold mt-1 flex-1">หัวหน้าทีมจัดงานกีฬาสี</h3>
+<button class="open-modal mt-4 self-start px-4 py-2 text-sm rounded-full bg-brown text-white hover:bg-dark" data-title="หัวหน้าทีมจัดงานกีฬาสี" data-desc="วางแผนและบริหารทีมงานกว่า 30 คน ประสานงานงบประมาณและตารางกิจกรรม แสดงทักษะภาวะผู้นำและการสื่อสาร" data-img="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1400&q=80">ดูรายละเอียด</button></div></article><article data-cat="creative" class="card bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition flex flex-col">
+<!-- เปลี่ยนเป็นรูปหน้าปกผลงานชิ้นที่ 6: images/project6.jpg -->
+<img src="https://images.unsplash.com/photo-1559027615-cd4628902d4a?auto=format&fit=crop&w=900&q=80" alt="รูปหน้าปกกิจกรรมจิตอาสา" loading="lazy" class="aspect-video w-full object-cover" onerror="this.style.opacity=.15" >
+<div class="p-5 flex-1 flex flex-col"><span class="text-xs text-brown">กิจกรรม/สร้างสรรค์</span>
+<h3 class="font-semibold mt-1 flex-1">โครงการจิตอาสาสอนน้อง</h3>
+<button class="open-modal mt-4 self-start px-4 py-2 text-sm rounded-full bg-brown text-white hover:bg-dark" data-title="โครงการจิตอาสาสอนน้อง" data-desc="จัดกิจกรรมติวและเล่นเกมการเรียนรู้ให้นักเรียนระดับประถมในชุมชน จำนวน 5 ครั้ง" data-img="https://images.unsplash.com/photo-1559027615-cd4628902d4a?auto=format&fit=crop&w=1400&q=80">ดูรายละเอียด</button></div></article></div>
+</section>
+<!-- Modal -->
+<div id="modal" class="hidden fixed inset-0 z-50 bg-black/60 items-center justify-center p-4">
+  <div class="bg-white rounded-2xl max-w-3xl w-full max-h-[90vh] overflow-auto relative">
+    <button id="closeModal" class="absolute top-3 right-3 w-9 h-9 rounded-full bg-white/90 text-xl shadow">✕</button>
+    <!-- รูปใน Modal จะดึงมาจากรูปหน้าปกของการ์ดนั้น (data-img) — แก้ที่ปุ่ม "ดูรายละเอียด" ของแต่ละการ์ด หรือใส่รูปประกอบเพิ่มเอง -->
+    <img id="mImg" src="" alt="รูปประกอบผลงาน" class="w-full aspect-video object-cover">
+    <div class="p-6"><h3 id="mTitle" class="text-xl font-bold"></h3><p id="mDesc" class="mt-3 text-stone-600 leading-relaxed"></p></div>
+  </div>
+</div>
+</main>
+<!-- ===== Footer (เหมือนกันทุกหน้า) ===== -->
+<footer class="bg-dark text-sand mt-16">
+  <div class="max-w-6xl mx-auto px-4 py-8 text-sm flex flex-col md:flex-row justify-between gap-2">
+    <p>© 2026 นางสาว ชวัลลักษณ์ กระสังข์ · โรงเรียนเตรียมอุดมศึกษาพัฒนาการรัชดา</p>
+    <p>Portfolio สำหรับ TCAS รอบ Portfolio</p>
+  </div>
+</footer>
+<script>
+document.getElementById('menuBtn').onclick=()=>{const m=document.getElementById('mobileNav');m.classList.toggle('hidden');m.classList.toggle('flex')};
+
+const fb=document.querySelectorAll('.filter'),cs=document.querySelectorAll('.card');
+fb.forEach(b=>b.onclick=()=>{fb.forEach(x=>x.className='filter px-4 py-2 rounded-full text-sm bg-sand');b.className='filter px-4 py-2 rounded-full text-sm bg-brown text-white';
+cs.forEach(c=>c.style.display=(b.dataset.f==='all'||c.dataset.cat===b.dataset.f)?'':'none')});
+const m=document.getElementById('modal');
+document.querySelectorAll('.open-modal').forEach(b=>b.onclick=()=>{mImg.src=b.dataset.img;mTitle.textContent=b.dataset.title;mDesc.textContent=b.dataset.desc;m.classList.remove('hidden');m.classList.add('flex')});
+const cl=()=>{m.classList.add('hidden');m.classList.remove('flex')};
+closeModal.onclick=cl;m.onclick=e=>{if(e.target===m)cl()};document.onkeydown=e=>{if(e.key==='Escape')cl()};
+</script>
+</body>
+</html>

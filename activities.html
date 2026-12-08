@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>กิจกรรมและเกียรติบัตร | ชวัลลักษณ์ กระสังข์ Portfolio</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script>tailwind.config={theme:{extend:{colors:{cream:'#FAF6F0',sand:'#EFE6D8',brown:'#8B6B4A',dark:'#3E3125'}}}}</script>
+<link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>body{font-family:'Sarabun',sans-serif}</style>
+</head>
+<body class="bg-cream text-dark min-h-screen flex flex-col">
+<!-- ===== Navbar (เหมือนกันทุกหน้า) ===== -->
+<header class="sticky top-0 z-40 bg-white/90 backdrop-blur border-b border-sand">
+  <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+    <a href="index.html" class="font-bold text-lg text-brown">Chawanlak.</a>
+    <nav class="hidden md:flex gap-6 text-sm"><a href="index.html" class="py-1 border-b-2 border-transparent text-stone-600 hover:text-brown">หน้าแรก</a><a href="about.html" class="py-1 border-b-2 border-transparent text-stone-600 hover:text-brown">เกี่ยวกับฉัน</a><a href="projects.html" class="py-1 border-b-2 border-transparent text-stone-600 hover:text-brown">ผลงาน</a><a href="activities.html" class="py-1 border-b-2 border-brown text-brown font-semibold">กิจกรรม/เกียรติบัตร</a><a href="contact.html" class="py-1 border-b-2 border-transparent text-stone-600 hover:text-brown">ติดต่อ</a></nav>
+    <button id="menuBtn" class="md:hidden text-2xl" aria-label="เมนู">☰</button>
+  </div>
+  <nav id="mobileNav" class="hidden md:hidden flex-col gap-3 px-4 pb-4 text-sm bg-white"><a href="index.html" class="py-1 border-b-2 border-transparent text-stone-600 hover:text-brown">หน้าแรก</a><a href="about.html" class="py-1 border-b-2 border-transparent text-stone-600 hover:text-brown">เกี่ยวกับฉัน</a><a href="projects.html" class="py-1 border-b-2 border-transparent text-stone-600 hover:text-brown">ผลงาน</a><a href="activities.html" class="py-1 border-b-2 border-brown text-brown font-semibold">กิจกรรม/เกียรติบัตร</a><a href="contact.html" class="py-1 border-b-2 border-transparent text-stone-600 hover:text-brown">ติดต่อ</a></nav>
+</header>
+<main class="flex-1">
+<section class="max-w-6xl mx-auto px-4 py-14">
+  <h1 class="text-3xl font-bold">กิจกรรมและเกียรติบัตร</h1>
+  <h2 class="text-xl font-semibold mt-8 mb-4">แกลเลอรีกิจกรรม</h2>
+  <div class="grid grid-cols-2 md:grid-cols-3 gap-4"><!-- เปลี่ยนเป็นรูปกิจกรรมที่ 1: images/activity1.jpg -->
+<img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=900&q=80" alt="ค่ายวิชาการ" loading="lazy" class="lb aspect-square w-full object-cover rounded-xl cursor-zoom-in hover:opacity-90 transition" onerror="this.style.opacity=.15" ><!-- เปลี่ยนเป็นรูปกิจกรรมที่ 2: images/activity2.jpg -->
+<img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=900&q=80" alt="กิจกรรมในห้องเรียน" loading="lazy" class="lb aspect-square w-full object-cover rounded-xl cursor-zoom-in hover:opacity-90 transition" onerror="this.style.opacity=.15" ><!-- เปลี่ยนเป็นรูปกิจกรรมที่ 3: images/activity3.jpg -->
+<img src="https://images.unsplash.com/photo-1559027615-cd4628902d4a?auto=format&fit=crop&w=900&q=80" alt="จิตอาสา" loading="lazy" class="lb aspect-square w-full object-cover rounded-xl cursor-zoom-in hover:opacity-90 transition" onerror="this.style.opacity=.15" ><!-- เปลี่ยนเป็นรูปกิจกรรมที่ 4: images/activity4.jpg -->
+<img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=900&q=80" alt="กิจกรรมกลุ่ม" loading="lazy" class="lb aspect-square w-full object-cover rounded-xl cursor-zoom-in hover:opacity-90 transition" onerror="this.style.opacity=.15" ><!-- เปลี่ยนเป็นรูปกิจกรรมที่ 5: images/activity5.jpg -->
+<img src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=900&q=80" alt="ประชุมวางแผนกิจกรรม" loading="lazy" class="lb aspect-square w-full object-cover rounded-xl cursor-zoom-in hover:opacity-90 transition" onerror="this.style.opacity=.15" ><!-- เปลี่ยนเป็นรูปกิจกรรมที่ 6: images/activity6.jpg -->
+<img src="https://images.unsplash.com/photo-1523580846011-d3a5bc25702b?auto=format&fit=crop&w=900&q=80" alt="เข้าร่วมงานแนะแนว" loading="lazy" class="lb aspect-square w-full object-cover rounded-xl cursor-zoom-in hover:opacity-90 transition" onerror="this.style.opacity=.15" ></div>
+  <h2 class="text-xl font-semibold mt-12 mb-4">เกียรติบัตร</h2>
+  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5"><figure><!-- เปลี่ยนเป็นรูปเกียรติบัตรที่ 1: images/cert1.jpg -->
+<img src="https://images.unsplash.com/photo-1589330694653-ded6df03f754?auto=format&fit=crop&w=900&q=80" alt="เกียรติบัตรการแข่งขันโครงงาน" loading="lazy" class="lb aspect-[4/3] w-full object-cover rounded-xl shadow cursor-zoom-in bg-white p-1 hover:shadow-lg transition" onerror="this.style.opacity=.15" ><figcaption class="text-sm text-center mt-2 text-stone-600">เกียรติบัตรการแข่งขันโครงงาน</figcaption></figure><figure><!-- เปลี่ยนเป็นรูปเกียรติบัตรที่ 2: images/cert2.jpg -->
+<img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=900&q=80" alt="เกียรติบัตรค่ายวิชาการ" loading="lazy" class="lb aspect-[4/3] w-full object-cover rounded-xl shadow cursor-zoom-in bg-white p-1 hover:shadow-lg transition" onerror="this.style.opacity=.15" ><figcaption class="text-sm text-center mt-2 text-stone-600">เกียรติบัตรค่ายวิชาการ</figcaption></figure><figure><!-- เปลี่ยนเป็นรูปเกียรติบัตรที่ 3: images/cert3.jpg -->
+<img src="https://images.unsplash.com/photo-1606326608606-aa0b62935f2b?auto=format&fit=crop&w=900&q=80" alt="เกียรติบัตรจิตอาสา" loading="lazy" class="lb aspect-[4/3] w-full object-cover rounded-xl shadow cursor-zoom-in bg-white p-1 hover:shadow-lg transition" onerror="this.style.opacity=.15" ><figcaption class="text-sm text-center mt-2 text-stone-600">เกียรติบัตรจิตอาสา</figcaption></figure><figure><!-- เปลี่ยนเป็นรูปเกียรติบัตรที่ 4: images/cert4.jpg -->
+<img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=900&q=80" alt="เกียรติบัตรผลการเรียนดีเด่น" loading="lazy" class="lb aspect-[4/3] w-full object-cover rounded-xl shadow cursor-zoom-in bg-white p-1 hover:shadow-lg transition" onerror="this.style.opacity=.15" ><figcaption class="text-sm text-center mt-2 text-stone-600">เกียรติบัตรผลการเรียนดีเด่น</figcaption></figure></div>
+</section>
+<!-- Lightbox -->
+<div id="lightbox" class="hidden fixed inset-0 z-50 bg-black/85 items-center justify-center p-4 cursor-zoom-out">
+  <img id="lbImg" src="" alt="รูปขยาย" class="max-w-full max-h-[90vh] rounded-lg">
+</div>
+</main>
+<!-- ===== Footer (เหมือนกันทุกหน้า) ===== -->
+<footer class="bg-dark text-sand mt-16">
+  <div class="max-w-6xl mx-auto px-4 py-8 text-sm flex flex-col md:flex-row justify-between gap-2">
+    <p>© 2026 นางสาว ชวัลลักษณ์ กระสังข์ · โรงเรียนเตรียมอุดมศึกษาพัฒนาการรัชดา</p>
+    <p>Portfolio สำหรับ TCAS รอบ Portfolio</p>
+  </div>
+</footer>
+<script>
+document.getElementById('menuBtn').onclick=()=>{const m=document.getElementById('mobileNav');m.classList.toggle('hidden');m.classList.toggle('flex')};
+
+const lbx=document.getElementById('lightbox');
+document.querySelectorAll('.lb').forEach(i=>i.onclick=()=>{lbImg.src=i.src.replace(/w=\d+/,'w=1600');lbx.classList.remove('hidden');lbx.classList.add('flex')});
+const close=()=>{lbx.classList.add('hidden');lbx.classList.remove('flex')};
+lbx.onclick=close;document.onkeydown=e=>{if(e.key==='Escape')close()};
+</script>
+</body>
+</html>
